@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GPT Warangal Semester 5</string>
+    <string name="title_activity_main">GPT Warangal Semester 5</string>
+    <string name="package_name">in.gptwarangal.sem5timetable</string>
+    <string name="custom_url_scheme">in.gptwarangal.sem5timetable</string>
+</resources>

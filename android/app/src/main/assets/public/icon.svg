@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1D4ED8"/>
+  <rect x="88" y="108" width="336" height="316" rx="32" fill="#FFFFFF"/>
+  <rect x="88" y="108" width="336" height="86" rx="32" fill="#0F172A"/>
+  <rect x="88" y="162" width="336" height="32" fill="#0F172A"/>
+  <rect x="156" y="72" width="28" height="68" rx="14" fill="#FFFFFF"/>
+  <rect x="328" y="72" width="28" height="68" rx="14" fill="#FFFFFF"/>
+  <text x="256" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" letter-spacing="2">DME V-A</text>
+  <rect x="130" y="230" width="68" height="52" rx="10" fill="#EFF6FF"/>
+  <rect x="222" y="230" width="68" height="52" rx="10" fill="#1D4ED8"/>
+  <rect x="314" y="230" width="68" height="52" rx="10" fill="#EFF6FF"/>
+  <rect x="130" y="302" width="68" height="52" rx="10" fill="#EFF6FF"/>
+  <rect x="222" y="302" width="68" height="52" rx="10" fill="#EFF6FF"/>
+  <rect x="314" y="302" width="68" height="52" rx="10" fill="#FEF2F2"/>
+  <rect x="130" y="374" width="252" height="18" rx="9" fill="#E2E8F0"/>
+</svg>

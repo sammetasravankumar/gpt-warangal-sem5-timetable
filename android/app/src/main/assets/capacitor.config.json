@@ -1,0 +1,8 @@
+{
+	"appId": "in.gptwarangal.sem5timetable",
+	"appName": "GPT Warangal Semester 5",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	}
+}
