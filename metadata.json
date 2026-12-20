@@ -1,0 +1,6 @@
+{
+  "name": "DME V-A Timetable & Calendar",
+  "description": "Offline-ready timetable and academic calendar (Dec 2026 – May 2027) for Government Polytechnic Warangal DME 5th Semester Section A, with daily classes, faculty, Sundays, second Saturdays, and Telangana holidays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
